@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "917002481155",
+    "project_id": "buddy-94277",
+    "storage_bucket": "buddy-94277.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917002481155:android:15521612e25b738f5fe836",
+        "android_client_info": {
+          "package_name": "com.task.buddy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "917002481155-6od4iptpotq8kf0k8rbcbvmg1pn8ek91.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.task.buddy",
+            "certificate_hash": "1d0bc089b079e29c5b2f5cd4d4b337c71e288bd3"
+          }
+        },
+        {
+          "client_id": "917002481155-idinq4snlue2f4tid56ik09i1uhaagt6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAId83ikk6ZARKocD3UvlrVmMKXeIT6e80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "917002481155-idinq4snlue2f4tid56ik09i1uhaagt6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

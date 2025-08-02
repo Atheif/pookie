@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "128740660627",
+    "firebase_url": "https://coffeeshop-7e84f-default-rtdb.firebaseio.com",
+    "project_id": "coffeeshop-7e84f",
+    "storage_bucket": "coffeeshop-7e84f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128740660627:android:104a6217145344af280466",
+        "android_client_info": {
+          "package_name": "com.example.untitled1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128740660627-c801am0c5cfnp6afipndujpnoarpaqf8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.untitled1",
+            "certificate_hash": "1d0bc089b079e29c5b2f5cd4d4b337c71e288bd3"
+          }
+        },
+        {
+          "client_id": "128740660627-8d7e3anqffm4v9dr7124m3lus94rpm7t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpzZXLsSHDj-F5cTCMQOre7VqowS33wh0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128740660627-8d7e3anqffm4v9dr7124m3lus94rpm7t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
